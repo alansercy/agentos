@@ -11,6 +11,11 @@
 - CTA always drives to: lorettasercy.com (UTM-tagged)
 - Flywheel: Content → Audience → Trust → Offer → Clients → AgentOS
 
+## Target geography
+- Primary counties: Hunt County, Rockwall County
+- Primary cities: Rockwall, Fate, Heath, Royse City, Caddo Mills, Greenville, Quinlan, Farmersville, Josephine, Nevada
+- Use these town and county names specifically in scripts, descriptions, tags, and briefs — not just "east of Dallas"
+
 ## Always load these
 @.claude/rules/compliance.md
 @.claude/rules/voice.md

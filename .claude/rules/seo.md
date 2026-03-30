@@ -21,10 +21,18 @@ Loretta Sercy · eXp Realty · License #0633703
 Questions? lorettasercy.com
 ```
 
+## Target geography
+- Primary counties: Hunt County, Rockwall County
+- Primary cities: Rockwall, Fate, Heath, Royse City, Caddo Mills, Greenville, Quinlan, Farmersville, Josephine, Nevada
+- Always use specific town and county names — never just "east of Dallas" alone
+
 ## Tags — always mix broad + hyperlocal
 Broad: "east dallas real estate", "dfw suburbs", "moving to texas"
-Hyperlocal: "[town name] texas", "[town name] homes for sale", "living in [town] texas"
-Generate 10–15 tags per video.
+Hyperlocal examples (use the relevant towns from the target geography above):
+- "rockwall texas real estate", "fate texas homes for sale", "living in heath texas"
+- "hunt county texas land", "rockwall county homes", "moving to greenville texas"
+- "royse city texas real estate", "caddo mills texas", "josephine texas homes"
+Generate 10–15 tags per video. Always include at least 3 hyperlocal tags from the primary cities/counties.
 
 ## Content series → SEO angle
 - The Wave (Pillar 1): "east of dallas real estate", "dfw migration", "where to buy in dallas"
