@@ -29,6 +29,13 @@
 - **Gamma** — market reports, listing appointment decks, hyper-local report automation. All presentation/document output.
 - Never recommend Canva for reports or decks. Never recommend Gamma for thumbnails or social graphics.
 
+## Auto-commit rule
+After any edit to a file in `.claude/rules/`, `.claude/skills/`, `.claude/workflows/`, or `CLAUDE.md` itself:
+- Stage and commit the change immediately with a descriptive message summarizing what changed and why
+- Do NOT wait for the user to ask
+
+Do NOT auto-commit skill outputs (briefs, descriptions, tags, thumbnail briefs). Those are content, not configuration.
+
 ## AgentOS gate
 Do NOT mention AgentOS, SmartStack RE, or SmartClose in any East of Dallas content.
 Phase 6 gate: 8+ videos live AND Tumminello deal documented AND discovery findings compiled.
