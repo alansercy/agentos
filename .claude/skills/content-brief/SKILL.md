@@ -18,9 +18,11 @@ Ask for these if not provided:
 2. Read @.claude/rules/compliance.md — flag any talking point that risks compliance
 3. Keep the brief to one page. She's reading this before she films, not studying it.
 4. For any talking point that needs a stat or data citation, search the web before writing the brief:
-   - Search order: Texas A&M Real Estate Research Center → U.S. Census Bureau → local MLS public reports
+   - Sources: Texas A&M Real Estate Research Center (trerc.tamu.edu) and U.S. Census Bureau only — do not search MLS, Redfin, Zillow, or local market reports
+   - Maximum 5 web searches total per brief — stop as soon as credible figures are found
    - If a credible figure is found: pull it, attribute it inline (e.g. "according to Texas A&M Real Estate Research Center"), and insert it directly into the talking point
-   - If no credible source is found after searching: write the talking point without the stat and add a compliance flag for Loretta to verify before filming
+   - If no credible source is found after searching: write the talking point using directional language only (e.g. "prices are higher closer in", "land is still available") — do not flag for Loretta to review unless a specific claim is compliance-sensitive
+   - For affordability and price comparisons between cities: always use directional language — never search for or cite specific city-level price figures
    - Never insert a figure without attribution. Never estimate or fabricate data.
 
 ## Output format
