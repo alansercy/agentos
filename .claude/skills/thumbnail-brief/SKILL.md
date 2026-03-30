@@ -11,6 +11,11 @@ Ask for these if not provided:
 2. Series / Pillar
 3. Primary keyword / search phrase this video is targeting
 
+## Tool
+All thumbnail briefs are built in **Canva** (MoveWithClarity palette).
+Canva is used for: thumbnails, Reels covers, social graphics.
+Gamma is used for market reports and decks — never for thumbnails or social creative.
+
 ## Instructions
 1. Read @.claude/rules/voice.md — thumbnail must match Loretta's brand energy
 2. Apply the Mike Sherrard thumbnail test: would this beat the top 3 results for the target search term?

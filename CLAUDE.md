@@ -24,6 +24,11 @@
 ## Workflow specs (load when building automations)
 @.claude/workflows/n8n-specs.md
 
+## Tool usage
+- **Canva** — thumbnails, Reels covers, social graphics. All visual creative output.
+- **Gamma** — market reports, listing appointment decks, hyper-local report automation. All presentation/document output.
+- Never recommend Canva for reports or decks. Never recommend Gamma for thumbnails or social graphics.
+
 ## AgentOS gate
 Do NOT mention AgentOS, SmartStack RE, or SmartClose in any East of Dallas content.
 Phase 6 gate: 8+ videos live AND Tumminello deal documented AND discovery findings compiled.
