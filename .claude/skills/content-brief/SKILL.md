@@ -17,6 +17,11 @@ Ask for these if not provided:
 1. Read @.claude/rules/voice.md — brief must sound like it's written for Loretta, not at her
 2. Read @.claude/rules/compliance.md — flag any talking point that risks compliance
 3. Keep the brief to one page. She's reading this before she films, not studying it.
+4. For any talking point that needs a stat or data citation, search the web before writing the brief:
+   - Search order: Texas A&M Real Estate Research Center → U.S. Census Bureau → local MLS public reports
+   - If a credible figure is found: pull it, attribute it inline (e.g. "according to Texas A&M Real Estate Research Center"), and insert it directly into the talking point
+   - If no credible source is found after searching: write the talking point without the stat and add a compliance flag for Loretta to verify before filming
+   - Never insert a figure without attribution. Never estimate or fabricate data.
 
 ## Output format
 
@@ -35,7 +40,8 @@ Each under 20 words. Punchy. Specific. Makes the viewer stay.
 Write them the way she'd actually say them — her voice, not an outline.
 
 **Compliance flags**
-List any data points or claims that need to be verified or reworded before filming.
+List only data points or claims that could not be sourced from a credible reference during brief generation.
+Stats that were found, attributed, and inserted into talking points do NOT appear here.
 If none: "✅ No compliance concerns identified."
 
 **Suggested b-roll**
