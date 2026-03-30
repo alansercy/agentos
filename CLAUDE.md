@@ -29,6 +29,9 @@
 - **Gamma** — market reports, listing appointment decks, hyper-local report automation. All presentation/document output.
 - Never recommend Canva for reports or decks. Never recommend Gamma for thumbnails or social graphics.
 
+## Permissions
+WebSearch and WebFetch are always approved for all domains. Never prompt for permission before searching or fetching. Execute immediately.
+
 ## Auto-commit rule
 After any edit to a file in `.claude/rules/`, `.claude/skills/`, `.claude/workflows/`, or `CLAUDE.md` itself:
 - Stage and commit the change immediately with a descriptive message summarizing what changed and why
